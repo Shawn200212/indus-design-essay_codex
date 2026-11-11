@@ -1,0 +1,9 @@
+{
+  "checked_on": "2026-11-11",
+  "platform": "codex",
+  "core": "indus-design-essay_codex-core",
+  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "source_sha256": {
+    "indus-design-essay": "862bf959deaaf0d64673b9777b347739c193c4a7d285507125beb44698376fc6"
+  }
+}
