@@ -1,8 +1,8 @@
 {
-  "checked_on": "2026-11-11",
+  "checked_on": "2026-11-28",
   "platform": "codex",
   "core": "indus-design-essay_codex-core",
-  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "behavior_scope": "Skill validator, package audit and isolated installation; the change since 1.1.0 is one routing boundary in the body (Unreadable gameplay design goes to unreadable-play-director); no native Claude model, live editor or engine certification",
   "source_sha256": {
     "indus-design-essay": "862bf959deaaf0d64673b9777b347739c193c4a7d285507125beb44698376fc6"
   }
